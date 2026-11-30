@@ -1,5 +1,5 @@
 package dijkstraSSSP;
-public class DijkstraSSSP {
+public class SSSP {
     public void shortestPaths(int cost[][], int v,
             int dist[], int S[], int n) {
         for (int i = 0; i < n; i++)
@@ -8,6 +8,8 @@ public class DijkstraSSSP {
         dist[v] = 0;
         for (int i = 1; i < n; i++) {
             int u = minDist(dist, S, n);
+            if (u == -1)
+                break;
             S[u] = 1;
             for (int w = 0; w < n; w++) {
                 if (S[w] == 0 &&
@@ -31,11 +33,10 @@ public class DijkstraSSSP {
         return u;
     }
     public void displayDist(int dist[], int n) {
+        System.out.println("Shortest distances from source vertex 0:");
         for (int i = 0; i < n; i++) {
-            if (dist[i] == Integer.MAX_VALUE)
-                System.out.println("INF");
-            else
-                System.out.println(dist[i]);
+            System.out.println("Vertex " + i + " : " +
+                (dist[i] == Integer.MAX_VALUE ? "INF" : dist[i]));
         }
     }
     public static void main(String args[]) {
@@ -47,10 +48,10 @@ public class DijkstraSSSP {
             {Integer.MAX_VALUE, 20, 35, Integer.MAX_VALUE, 0, Integer.MAX_VALUE},
             {Integer.MAX_VALUE, Integer.MAX_VALUE, Integer.MAX_VALUE, Integer.MAX_VALUE, 3, 0}
         };
-        int dist[] = new int[6];
-        int S[] = new int[6];
         int n = 6;
-        DijkstraSSSP d = new DijkstraSSSP();
+        int dist[] = new int[n];
+        int S[] = new int[n];
+        SSSP d = new SSSP();
         d.shortestPaths(cost, 0, dist, S, n);
         d.displayDist(dist, n);
     }
