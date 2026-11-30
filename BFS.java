@@ -1,6 +1,6 @@
 package bs;
 import java.util.*;
-public class Bs {
+public class BFS {
     public int vertices;
     public int adjMat[][];
     public Bs() {
