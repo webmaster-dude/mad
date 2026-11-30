@@ -1,5 +1,5 @@
 package allpair;
-public class AllPair {
+public class ASSP {
     public void pairs(int cost[][], int n) {
         for (int k = 0; k < n; k++) {
             for (int i = 0; i < n; i++) {
@@ -24,7 +24,6 @@ public class AllPair {
         }
     }
     public static void main(String[] args) {
-        AllPair ap = new AllPair();
         int n = 4;
         int[][] cost = {
             {0, 5, Integer.MAX_VALUE, 10},
@@ -32,6 +31,7 @@ public class AllPair {
             {Integer.MAX_VALUE, Integer.MAX_VALUE, 0, 1},
             {Integer.MAX_VALUE, Integer.MAX_VALUE, Integer.MAX_VALUE, 0}
         };
+        ASSP ap = new ASSP();
         ap.pairs(cost, n);
     }
 }
