@@ -1,4 +1,3 @@
-package allpair;
 public class ASSP {
     public void pairs(int cost[][], int n) {
         for (int k = 0; k < n; k++) {
