@@ -1,4 +1,3 @@
-package mergesort;
 public class MergeSort {
     void merge(int a[], int low, int mid, int high) {
         int b[] = new int[100];
