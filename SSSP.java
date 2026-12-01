@@ -1,4 +1,3 @@
-package dijkstraSSSP;
 public class SSSP {
     public void shortestPaths(int cost[][], int v,
             int dist[], int S[], int n) {
