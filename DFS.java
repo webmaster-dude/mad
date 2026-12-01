@@ -1,4 +1,3 @@
-package dfs;
 public class DFS {
     public int vertices;
     public int adjMat[][];
