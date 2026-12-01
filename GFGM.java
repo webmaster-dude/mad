@@ -1,5 +1,5 @@
 import java.util.*;
-class GfGM {
+class GFGM {
     static boolean goodcolor(List<Integer> adj[], int[] col) {
         for (int i = 0; i < col.length; i++) {
             for (int it : adj[i]) {
@@ -44,6 +44,7 @@ class GfGM {
             {1, 3}, {2, 3}
         };
         int m = 3;
+        System.out.println("\nIs it possible to colour the given graph with only "+m+" different colours ?\n");
         System.out.println(
             graphColoring(V, edges, m) ? "true" : "false"
         );
