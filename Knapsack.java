@@ -1,4 +1,3 @@
-package knapsack;
 public class Knapsack {
     void Knapsack(int capacity, int n, int profit[], int weight[], double x[])
     {
