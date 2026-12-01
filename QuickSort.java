@@ -1,4 +1,3 @@
-package quicksort;
 public class QuickSort {
     int Partition(int a[], int m, int p) {
         int v, i, j;
