@@ -1,4 +1,3 @@
-package prims;
 public class Prims {
     public int n;
     public int cost[][];
